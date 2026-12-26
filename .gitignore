@@ -1,3 +1,4 @@
 *.zip
 release/Games/
 felix.bin
+/roms/
