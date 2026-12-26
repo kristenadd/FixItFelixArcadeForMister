@@ -57,6 +57,8 @@ Graphics come from `Data/texture2.bmp` and the `felix*.png` and `hammer*.png` re
 - `felixrommaker/` is the same tool in C for Windows (`felixrommaker.exe`, with stb_image and miniz vendored in `vendor/`). `embed.py` builds the program template and the record descriptions into it.
 - `mkrelease.sh` builds the game, the template and both tools, and checks that for every combination of optional inputs the Python and C tools write identical zips, that the program and graphics match the normal build, and that the checksums of the result are the ones the tool expects. It needs `REF`, a folder with `windows/FixitFelixJr.exe`, `fifj_upload/res_fif` and `megadrive/`, and writes the release to `OUT` (default `build/release`).
 
+`bubble_voices.py` is an optional extra step. It adds two voices from Psiomicron's "FIFJ PC Sound Pack", "Hey, you moved my stump!" and "Fix it Felix!", to a finished `felixjr.zip`, each starting with its speech bubble: `python bubble_voices.py felixjr.zip <sound pack folder> -o <new zip>`. It patches the released program (1.2 or later), so it needs no compiler. The two voices are not in the service mode sound test.
+
 `tools/rommaker/README.txt` is the user guide that ships with `felixrommaker.exe`.
 
 ## Source layout
